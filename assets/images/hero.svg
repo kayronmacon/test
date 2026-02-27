@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a24"/>
+      <stop offset="100%" stop-color="#24243a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="380" rx="16" fill="url(#bg)"/>
+  <!-- Window chrome -->
+  <rect x="20" y="20" width="480" height="340" rx="10" fill="#0f0f13" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <circle cx="42" cy="40" r="6" fill="#f87171"/>
+  <circle cx="62" cy="40" r="6" fill="#fbbf24"/>
+  <circle cx="82" cy="40" r="6" fill="#4ade80"/>
+  <!-- Fake browser bar -->
+  <rect x="100" y="32" width="300" height="16" rx="4" fill="rgba(255,255,255,0.06)"/>
+  <!-- Content placeholder bars -->
+  <rect x="40" y="70" width="200" height="12" rx="6" fill="url(#accent)" opacity="0.9"/>
+  <rect x="40" y="92" width="160" height="10" rx="5" fill="rgba(255,255,255,0.15)"/>
+  <rect x="40" y="112" width="180" height="10" rx="5" fill="rgba(255,255,255,0.10)"/>
+  <rect x="40" y="132" width="140" height="10" rx="5" fill="rgba(255,255,255,0.07)"/>
+  <!-- Buttons -->
+  <rect x="40" y="158" width="90" height="32" rx="8" fill="url(#accent)"/>
+  <rect x="142" y="158" width="90" height="32" rx="8" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <!-- Right panel / image block -->
+  <rect x="280" y="65" width="200" height="260" rx="12" fill="rgba(99,102,241,0.12)" stroke="rgba(99,102,241,0.25)" stroke-width="1"/>
+  <circle cx="380" cy="170" r="50" fill="url(#accent)" opacity="0.25"/>
+  <circle cx="380" cy="170" r="32" fill="url(#accent)" opacity="0.4"/>
+  <!-- Stats row -->
+  <rect x="40" y="240" width="80" height="60" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <rect x="132" y="240" width="80" height="60" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <rect x="224" y="240" width="40" height="60" rx="8" fill="rgba(99,102,241,0.15)" stroke="rgba(99,102,241,0.3)" stroke-width="1"/>
+</svg>

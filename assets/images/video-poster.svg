@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480">
+  <defs>
+    <linearGradient id="vbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f13"/>
+      <stop offset="100%" stop-color="#1a1a24"/>
+    </linearGradient>
+    <linearGradient id="vg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="860" height="480" fill="url(#vbg)"/>
+  <!-- Play circle -->
+  <circle cx="430" cy="240" r="70" fill="url(#vg)" opacity="0.9"/>
+  <polygon points="415,215 415,265 460,240" fill="white"/>
+  <!-- Label -->
+  <text x="430" y="350" font-family="sans-serif" font-size="14" fill="rgba(255,255,255,0.4)" text-anchor="middle">Drop your video in assets/videos/demo.mp4</text>
+</svg>

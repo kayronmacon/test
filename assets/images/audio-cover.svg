@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260">
+  <defs>
+    <linearGradient id="ac-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#1a1a2e"/>
+      <stop offset="50%"  stop-color="#16213e"/>
+      <stop offset="100%" stop-color="#0f3460"/>
+    </linearGradient>
+    <linearGradient id="ac-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="ac-center" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="260" height="260" fill="url(#ac-bg)"/>
+
+  <!-- Ambient glow -->
+  <circle cx="130" cy="130" r="100" fill="url(#ac-center)"/>
+
+  <!-- Vinyl rings -->
+  <circle cx="130" cy="130" r="110" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <circle cx="130" cy="130" r="95"  fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+  <circle cx="130" cy="130" r="80"  fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <circle cx="130" cy="130" r="65"  fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+  <circle cx="130" cy="130" r="50"  fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+
+  <!-- Gradient ring -->
+  <circle cx="130" cy="130" r="40" fill="none" stroke="url(#ac-ring)" stroke-width="2.5" opacity="0.7"/>
+
+  <!-- Center hole -->
+  <circle cx="130" cy="130" r="14" fill="#0f0f13"/>
+  <circle cx="130" cy="130" r="5"  fill="rgba(99,102,241,0.4)"/>
+
+  <!-- Music note -->
+  <text x="130" y="56" font-family="sans-serif" font-size="22" fill="rgba(165,180,252,0.55)" text-anchor="middle">♪</text>
+
+  <!-- Label -->
+  <text x="130" y="248" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,0.3)" text-anchor="middle">Replace with album art</text>
+</svg>

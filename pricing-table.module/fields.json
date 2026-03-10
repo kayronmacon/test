@@ -1,0 +1,703 @@
+[ {
+  "id" : "2e0cc185-1709-60ce-3268-9ab06053bec5",
+  "name" : "title",
+  "label" : "Table Features",
+  "required" : false,
+  "locked" : false,
+  "validation_regex" : "",
+  "allow_new_line" : false,
+  "show_emoji_picker" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Compare Features"
+}, {
+  "id" : "f370bc34-1df8-a7ca-3c0c-e325007a7c0a",
+  "name" : "features",
+  "label" : "Features",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : 1,
+    "max" : 4,
+    "sorting_label_field" : null,
+    "default" : 4
+  },
+  "children" : [ {
+    "id" : "2ee8292c-7e7e-b579-9a50-aa91b05bb454",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "validation_regex" : "",
+    "allow_new_line" : false,
+    "show_emoji_picker" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Free"
+  }, {
+    "id" : "62160e03-b850-3f14-9cf1-5cb5eb797fc0",
+    "name" : "price_desc",
+    "label" : "Price Description",
+    "required" : false,
+    "locked" : false,
+    "validation_regex" : "",
+    "allow_new_line" : false,
+    "show_emoji_picker" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "per month"
+  }, {
+    "id" : "c348f7b9-5854-9a8b-7197-4bb97a9a4584",
+    "name" : "price",
+    "label" : "Price",
+    "required" : false,
+    "locked" : false,
+    "display" : "text",
+    "min" : 0,
+    "max" : 500,
+    "step" : 1,
+    "prefix" : "$",
+    "type" : "number",
+    "display_width" : null,
+    "default" : 10
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "title" : "Starter",
+    "price_desc" : "free",
+    "price" : 0
+  }, {
+    "title" : "Pro",
+    "price_desc" : "per month",
+    "price" : 49
+  }, {
+    "title" : "Agency",
+    "price_desc" : "per month",
+    "price" : 99
+  }, {
+    "title" : "Enterprise",
+    "price_desc" : "per month",
+    "price" : 249
+  } ]
+}, {
+  "id" : "f92e9ed4-c34f-4e5a-b6d2-cf40a12b12fd",
+  "name" : "style",
+  "label" : "Style",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "e60fd1cf-b27d-18c8-33c3-34d68ec009c2",
+    "name" : "background_color",
+    "label" : "Background Color",
+    "required" : false,
+    "locked" : false,
+    "type" : "color",
+    "display_width" : null,
+    "default" : {
+      "color" : "#181b22",
+      "opacity" : 100
+    }
+  }, {
+    "id" : "44586fc5-bba9-0cc0-cfdc-13a22f626a65",
+    "name" : "primary",
+    "label" : "Primary",
+    "required" : false,
+    "locked" : false,
+    "type" : "color",
+    "display_width" : null,
+    "default" : {
+      "color" : "#FFFFFF",
+      "opacity" : 100
+    }
+  }, {
+    "id" : "db937073-ba33-f664-2bf8-54f5d7d81c8f",
+    "name" : "secondary",
+    "label" : "Secondary",
+    "required" : false,
+    "locked" : false,
+    "type" : "color",
+    "display_width" : null,
+    "default" : {
+      "color" : "#8b949e",
+      "opacity" : 100
+    }
+  }, {
+    "id" : "9313fad7-7f97-8bb0-52bc-cb67c405bd00",
+    "name" : "glow",
+    "label" : "Glow Border",
+    "required" : false,
+    "locked" : false,
+    "children" : [ {
+      "id" : "1e3576ed-f7bb-784b-ea15-3e568a71cf70",
+      "name" : "color_1",
+      "label" : "Color 1",
+      "required" : false,
+      "locked" : false,
+      "type" : "color",
+      "display_width" : null,
+      "default" : {
+        "color" : "#12c2e9",
+        "opacity" : 100
+      }
+    }, {
+      "id" : "dbbfa5af-da1b-971a-7b1c-242155e8079a",
+      "name" : "color_2",
+      "label" : "Color 2",
+      "required" : false,
+      "locked" : false,
+      "type" : "color",
+      "display_width" : null,
+      "default" : {
+        "color" : "#c471ed",
+        "opacity" : 100
+      }
+    }, {
+      "id" : "7e245f09-8d19-d9f6-7fb3-6a37cf34f2e6",
+      "name" : "color_3",
+      "label" : "Color 3",
+      "required" : false,
+      "locked" : false,
+      "type" : "color",
+      "display_width" : null,
+      "default" : {
+        "color" : "#f64f59",
+        "opacity" : 100
+      }
+    } ],
+    "tab" : "STYLE",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : {
+      "color_1" : {
+        "color" : "#12c2e9",
+        "opacity" : 100
+      },
+      "color_2" : {
+        "color" : "#c471ed",
+        "opacity" : 100
+      },
+      "color_3" : {
+        "color" : "#f64f59",
+        "opacity" : 100
+      }
+    }
+  } ],
+  "tab" : "STYLE",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "background_color" : {
+      "color" : "#181b22",
+      "opacity" : 100
+    },
+    "secondary" : {
+      "color" : "#8b949e",
+      "opacity" : 100
+    },
+    "primary" : {
+      "color" : "#FFFFFF",
+      "opacity" : 100
+    },
+    "glow" : {
+      "color_1" : {
+        "color" : "#12c2e9",
+        "opacity" : 100
+      },
+      "color_2" : {
+        "color" : "#c471ed",
+        "opacity" : 100
+      },
+      "color_3" : {
+        "color" : "#f64f59",
+        "opacity" : 100
+      }
+    }
+  }
+}, {
+  "id" : "48cacfe2-ffbe-5cc7-053f-73d99476fe5b",
+  "name" : "feature_section",
+  "label" : "Feature Section",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : 1,
+    "max" : 15,
+    "sorting_label_field" : null,
+    "default" : 3
+  },
+  "children" : [ {
+    "id" : "13d24db9-762d-7143-f20e-a846205f7d06",
+    "name" : "section_title",
+    "label" : "Section Title",
+    "required" : false,
+    "locked" : false,
+    "validation_regex" : "",
+    "allow_new_line" : false,
+    "show_emoji_picker" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Code completion"
+  }, {
+    "id" : "d65cfa0d-d683-fe02-841f-9ab0c51ca21f",
+    "name" : "feature",
+    "label" : "Feature",
+    "required" : false,
+    "locked" : false,
+    "occurrence" : {
+      "min" : 1,
+      "max" : 10,
+      "sorting_label_field" : null,
+      "default" : 4
+    },
+    "children" : [ {
+      "id" : "6651797d-506d-afcf-5013-e1eeab93b395",
+      "name" : "feature_title",
+      "label" : "Feature Title",
+      "required" : false,
+      "locked" : false,
+      "validation_regex" : "",
+      "allow_new_line" : false,
+      "show_emoji_picker" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : "Social marketing"
+    }, {
+      "id" : "fe101545-c476-b45e-efe4-3ffaf360bb00",
+      "name" : "premium",
+      "label" : "Premium",
+      "required" : false,
+      "locked" : false,
+      "display" : "toggle",
+      "type" : "boolean",
+      "display_width" : null,
+      "default" : false
+    }, {
+      "id" : "002b0342-9087-e78f-4849-46880d827bb3",
+      "name" : "premium_text",
+      "label" : "Premium text",
+      "required" : false,
+      "locked" : false,
+      "validation_regex" : "",
+      "visibility" : {
+        "controlling_field" : null,
+        "controlling_field_path" : "feature_section.feature.premium",
+        "controlling_value_regex" : "true",
+        "property" : null,
+        "operator" : "EQUAL",
+        "access" : null
+      },
+      "allow_new_line" : false,
+      "show_emoji_picker" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : ""
+    }, {
+      "id" : "fd19779f-7511-b111-7ce1-7e73b5eda5ab",
+      "name" : "tiers",
+      "label" : "Tiers",
+      "required" : false,
+      "locked" : false,
+      "occurrence" : {
+        "min" : 1,
+        "max" : 4,
+        "sorting_label_field" : null,
+        "default" : 4
+      },
+      "children" : [ {
+        "id" : "9675fb65-e9f9-edfa-7b31-ff4e7cc295c5",
+        "name" : "has_feature",
+        "label" : "Has Feature?",
+        "required" : false,
+        "locked" : false,
+        "display" : "toggle",
+        "type" : "boolean",
+        "display_width" : null,
+        "default" : false
+      }, {
+        "id" : "24357c78-43cd-2056-c810-3a632ac49d22",
+        "name" : "feature_description",
+        "label" : "Feature Description",
+        "required" : false,
+        "locked" : false,
+        "validation_regex" : "",
+        "allow_new_line" : false,
+        "show_emoji_picker" : false,
+        "type" : "text",
+        "display_width" : null,
+        "default" : ""
+      } ],
+      "tab" : "CONTENT",
+      "expanded" : false,
+      "group_occurrence_meta" : null,
+      "type" : "group",
+      "display_width" : null,
+      "default" : [ {
+        "has_feature" : false,
+        "feature_description" : ""
+      }, {
+        "has_feature" : false,
+        "feature_description" : ""
+      }, {
+        "has_feature" : false,
+        "feature_description" : ""
+      }, {
+        "has_feature" : false,
+        "feature_description" : ""
+      } ]
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : [ {
+      "feature_title" : "Social marketing",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : "Game Changer"
+      }, {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : "Game Changer"
+      }, {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : "Game Changer"
+      }, {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : "Game Changer"
+      } ]
+    } ]
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "section_title" : "Modules & Templates",
+    "feature" : [ {
+      "feature_title" : "All 50+ modules",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    }, {
+      "feature_title" : "Custom templates",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : true,
+        "feature_description" : "1 template",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "5 templates",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "Unlimited",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "Unlimited",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    }, {
+      "feature_title" : "Child theme support",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    }, {
+      "feature_title" : "White label",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    } ]
+  }, {
+    "section_title" : "Performance",
+    "feature" : [ {
+      "feature_title" : "95%+ Lighthouse score",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    }, {
+      "feature_title" : "Scoped CSS per module",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    }, {
+      "feature_title" : "Custom CSS & JS",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    }, {
+      "feature_title" : "Performance audits",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    } ]
+  }, {
+    "section_title" : "Support",
+    "feature" : [ {
+      "feature_title" : "Documentation access",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    }, {
+      "feature_title" : "Community access",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    }, {
+      "feature_title" : "Email support",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    }, {
+      "feature_title" : "Priority support",
+      "premium" : false,
+      "premium_text" : "",
+      "tiers" : [ {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : false,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      }, {
+        "has_feature" : true,
+        "feature_description" : "",
+        "premium" : false,
+        "premium_text" : ""
+      } ]
+    } ]
+  } ]
+} ]

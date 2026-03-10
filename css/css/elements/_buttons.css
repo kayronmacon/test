@@ -1,0 +1,115 @@
+
+ /* Button varibales */
+
+:root {
+
+ 
+  --button-height: 34px;
+  --button-width: 160px;
+  --button-width--smaller: 110px;
+  --button-width--smallest: 90px;
+  
+}
+
+.btn--rounded {
+  width: 48px;
+height: 48px;
+border-radius: 50%;
+background: var(--white, #fff);
+border: 1px solid var(--gray, #b5b8ba);
+color: var(--black);
+display: grid;
+place-items: center;
+}
+
+button,
+.button,
+.hs-button {
+  cursor: pointer;
+  display: inline-flex;
+  min-height: var(--button-height);
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.15s linear;
+  white-space: normal;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.button, .hs-button {
+  border-radius: 8px;
+  width: var(--button-width);
+}
+
+.btn--1, .btn--2 {
+  align-items: center;
+  border: 1px solid var(--white);
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  font-size: 0.8rem;
+  justify-content: center;
+  max-width: calc(var(--button-width) * 2);
+  padding: 0.35rem 0.7rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: border-radius 0.3s ease, opacity 0.3s ease;
+  width: 100%;
+}
+
+.btn--1 {
+  background-color: var(--white, #fff);
+  border: var(--white);
+  color: black;
+}
+
+.btn--1 .icon-greater-than {
+  filter: var(--black-filter);
+}
+
+.btn--2 {
+  background-color: var(--black);
+  color: var(--white, #fff);
+}
+
+.btn--2 .icon-greater-than {
+  filter: var(--white-filter);
+}
+
+.btn--1:hover,
+.btn--2:hover {
+  opacity: 0.8;
+}
+
+button:disabled,
+.button:disabled,
+.hs-button:disabled {
+  background-color: #D0D0D0;
+  border-color: #D0D0D0;
+  color: #E6E6E6;
+}
+
+/* No button */
+
+.no-button,
+.no-button:hover,
+.no-button:focus,
+.no-button:active {
+  background: none;
+  border: none;
+  border-radius: 0;
+  color: initial;
+  font-family: inherit;
+  font-size: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin-bottom: 0;
+  padding: 0;
+  text-align: left;
+  text-decoration: none;
+  transition: none;
+}

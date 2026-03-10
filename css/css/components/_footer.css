@@ -1,0 +1,122 @@
+
+
+.peerless-footer {
+    --footer-container-padding: 4.5rem 0 2.5rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: row;
+    height: 100%;
+  }
+  .peerless-footer__menu__container {
+    display: flex;
+  }
+  .peerless-footer__menu ul {
+    gap: 1rem;
+  }
+
+  .peerless-footer .m-footer-links ul {
+    padding: 0;
+  }
+
+  .peerless-footer__contact,
+  .peerless-footer__menu {
+    padding: 0 1rem;
+    line-height: 1.75rem;
+  }
+
+  .peerless-footer__logo {
+    padding: 0 1rem 0 0.3rem;
+  }
+  .peerless-footer__content {
+    padding: 0 0.3rem 0 1.5rem;
+    max-width: 520px;
+    width: auto;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .peerless-footer__left {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 41%;
+    justify-content: flex-end;
+    padding: var(--footer-container-padding);
+  }
+
+  .peerless-footer__right {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 59%;
+    /* background-color: #f8f8f9; */
+    padding: var(--footer-container-padding);
+  }
+
+  .peerless-footer__menu ul {
+    display: flex;
+    flex-direction: column;
+  }
+  @media screen and (max-width: 1200px) {
+  .peerless-footer {
+    flex-direction: column;
+  }
+  .peerless-footer__right, .peerless-footer__left {
+    width: 100%;
+    justify-content: space-evenly;
+  }
+}
+  @media screen and (max-width: 1024px) {
+
+
+    .peerless-footer__logo {
+      padding: 0 1rem 1rem 1rem;
+    }
+
+
+  }
+
+  @media screen and (max-width: 600px) {
+    .peerless-footer {
+      --footer-container-padding: 3rem 0 2rem 0;
+    }
+    .peerless-footer__logo {
+      padding: 0;
+    }
+    
+    .peerless-footer__right {
+      flex-direction: column;
+    }
+
+    .peerless-footer__left {
+      flex-direction: row;
+    }
+
+    .peerless-footer__content {
+      padding-left: 1.25rem;
+    }
+    .peerless-footer__contact, .peerless-footer__menu {
+      padding: 0 0.83rem;
+    }
+  }
+
+  @media screen and (max-width: 468px) {
+    .peerless-footer__left {
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+  }
+
+
+  }
+
+  .peerless-footer__bottom__content {
+    margin: 0 auto;
+    padding: 1.25rem 1rem;
+    text-align: center;
+    font-size: var(--base-font);
+    max-width: var(--content-width);
+    border-top: 1px solid var(--gray);
+  }

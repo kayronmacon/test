@@ -1,0 +1,390 @@
+@import "theme-overrides.css";
+
+/* Global Classes */
+body {
+    font-family:var(--main-font);
+    background-color: var(--background-color);
+}
+.t-sportfolio h2 {
+    text-align: center;
+    font-size: clamp(30px, 6vw, 70px);
+}
+.t-sportfolio h3 {
+    text-align: center;
+    font-size: clamp(22px, 4vw, 40px);
+}
+.t-sportfolio h4 {
+    text-align: center;
+    font-size: clamp(var(--font-medium), 3vw, 28px);
+    font-weight: bold;
+}
+
+/* Image reset */
+    img {
+        background-repeat: no-repeat;
+        background-size: cover;
+        shape-margin: 1rem;
+        height: auto;
+        vertical-align: middle;
+    }
+
+
+
+/* Containers */
+
+
+/* @supports will only run if supported by browser @supports (display: -webkit-inline-box) {
+     .hs_cos_wrapper_type_module {
+         display: -webkit-box;
+    }
+}
+ */
+.button {
+
+    min-width: var(--button-width);
+}
+  /* Underline Animation */
+
+  .underline-an {
+    display: inline-block;
+    position: relative;
+    margin-bottom: 20px;
+    width: fit-content;
+    color: var(--secondary-color); /* Color cannot be altered due to .icon-greater-than filter */
+  }
+  .underline-an a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+  }
+  
+  .underline-an::after {
+    background-color: var(--secondary-color);
+    bottom: -5px;
+    content: "";
+    height: 1px;
+    left: 0px;
+    position: absolute;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .3s ease-in-out;
+    width: 100%;
+  }
+  
+  .underline-an:hover::after {
+    transform: scaleX(1);
+  }
+
+  .icon-greater-than {
+    margin-left: 0.35rem;
+    height: 0.75rem;
+    filter: var(--secondary-filter);
+  }
+
+  
+  @media screen and (max-width: 768px) {
+  .icon-greater-than {
+      height: clamp(0.5rem, 2vw, 0.75rem);
+    }
+  }
+
+/* Form */
+
+
+
+/* Peerless Header */
+.menu__sidebar__links a:hover {
+    font-weight: bolder;
+  }
+
+
+/* Landing Page */
+.body-container--landing-page {
+  background-color: #fcfafc;
+}
+
+
+/* Animations */
+
+/* Aurora Glow */
+.s-border--an1 {
+    border: 4px solid transparent;
+    border-image: linear-gradient(135deg, var(--secondary-color), #c471ed, var(--primary-color));
+    border-image-slice: 1;
+    animation: aurora-glow 3s infinite ease-in-out;
+  }
+  
+  @keyframes aurora-glow {
+    0% {
+      border-image-source: linear-gradient(135deg, var(--secondary-color), #c471ed, var(--primary-color));
+      filter: drop-shadow(0 0 5px var(--secondary-color));
+    }
+    50% {
+      border-image-source: linear-gradient(135deg, var(--primary-color), var(--secondary-color), #c471ed);
+      filter: drop-shadow(0 0 10px var(--primary-color));
+    }
+    100% {
+      border-image-source: linear-gradient(135deg, var(--secondary-color), #c471ed, var(--primary-color));
+      filter: drop-shadow(0 0 5px #c471ed);
+    }
+  }
+  
+  /* Glitch Effect */
+  .s-border--an2 {
+    border: 3px solid transparent;
+    position: relative;
+  }
+  
+  .s-border--an2::before, .s-border--an2::after {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    border: 3px solid;
+    border-image: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    border-image-slice: 1;
+    filter: blur(2px);
+    animation: glitch 0.7s steps(5) infinite;
+  }
+  
+  @keyframes glitch {
+    0%, 100% {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+    33% {
+      clip-path: polygon(0 10%, 100% 5%, 100% 90%, 0 85%);
+    }
+    66% {
+      clip-path: polygon(0 5%, 100% 10%, 100% 95%, 0 90%);
+    }
+  }
+  
+  .s-border--an3 {
+    border: 6px solid transparent;
+    border-image: conic-gradient(var(--secondary-color), var(--alt-color--1), var(--primary-color), var(--secondary-color));
+    border-image-slice: 1;
+    animation: ripple-wave 5s infinite linear;
+  }
+  
+  @keyframes ripple-wave {
+    0% {
+      border-image-source: conic-gradient(var(--secondary-color), var(--alt-color--1), var(--primary-color), var(--secondary-color));
+    }
+    50% {
+      border-image-source: conic-gradient(var(--primary-color), var(--secondary-color), var(--alt-color--1), var(--primary-color));
+    }
+    100% {
+      border-image-source: conic-gradient(var(--secondary-color), var(--alt-color--1), var(--primary-color), var(--secondary-color));
+    }
+  }
+  
+  .s-border--an4 {
+    border: 4px dashed transparent;
+    position: relative;
+    animation: sparkle-pulse 2s infinite alternate ease-in-out;
+  }
+  
+  .s-border--an4::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 4px dashed;
+    border-image: linear-gradient(120deg, var(--secondary-color), var(--primary-color));
+    border-image-slice: 1;
+    animation: sparkle-move 3s infinite;
+  }
+  
+  @keyframes sparkle-pulse {
+    0% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1.1);
+      opacity: 0.7;
+    }
+  }
+  
+  @keyframes sparkle-move {
+    0% {
+      border-image-source: linear-gradient(120deg, var(--secondary-color), var(--primary-color));
+    }
+    100% {
+      border-image-source: linear-gradient(300deg, var(--secondary-color), var(--primary-color));
+    }
+  }
+  
+  .s-border--1 {
+    border: 3px solid transparent;
+    border-image: linear-gradient(45deg, var(--secondary-color), var(--primary-color));
+    border-image-slice: 1;
+  }
+
+
+  /* Text Overlay */
+.t-1-text-overlay {
+    position: absolute;
+    width: 100%;
+    max-width:var(--content-width);
+    height: 100%;
+    pointer-events: none;
+    text-align: center;
+    z-index: 10;
+    opacity: 1;
+    display: grid;
+    place-items: center;
+    transition: opacity 0.3s ease 0.3s;
+}
+
+.t-1-text-overlay h3 {
+    margin: 0;
+    color: var(--white, #fff);
+    word-break: break-word;
+    letter-spacing: 0.02em;
+    font-size: clamp(60px, 9vw, 120px);
+    text-shadow: 3px 5px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Hover effect for screens 768px and larger */
+@media screen and (min-width: 768px) {
+
+    #section-1,
+    #section-2,
+    #section-3,
+    #section-4,
+    #section-5,
+    #section-6,
+    #section-7,
+    #section-8,
+    #section-9,
+    #section-10 {
+        padding-top: 0;
+    }
+    
+    div .m-1-wrapper:hover {
+        border: var(--border-1);
+    }
+  }
+
+  /* A-Paper Styling */
+  @media screen and (min-width: 768px) {
+    .a-paper {
+        transform: perspective(600px) rotateX(45deg) scale(0.7);
+        transition: 0.4s ease all 0.3s;
+        min-height: 600px;
+        width: 100%;
+        position: relative;
+        display: grid;
+        place-items: center;
+        overflow-y: hidden;
+        z-index: 0;
+        outline: 0.5rem solid var(--primary-color);
+        border: var(--border-1);
+        /* Adds "padding" without shifting content */
+        backdrop-filter: blur(30px);
+        /* temporarily disable, may add as a boolean in settings.module box-shadow: var(--box-shadow-t-b); */
+        transition: all 0.4s ease; /* Or pick specific properties */
+    }
+
+    /*
+.a-paper-active {
+    transform: rotate(0deg) scale(1) translateY(10px);
+    margin: 0;
+    max-height: 600px;
+}*/
+
+.a-paper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--white); /* Set desired background */
+    filter: brightness(0.2); /* Optional: Apply brightness */
+    z-index: 1; /* Ensure it covers content inside */
+    opacity: 1; /* Fully visible */
+    transition: opacity 0.4s ease, filter 0.4s ease; /* Smooth transitions */
+    box-shadow: var(--box-shadow); /* Optional: Shadow effect */
+    border-radius: var(--border-radius); /* Match border radius */
+    pointer-events: none; /* Prevent interactions with the pseudo-element */
+}
+
+    /*
+.a-paper-active::before {
+    background: none;
+    filter: brightness(1);
+    opacity: 0;
+    z-index: -1;
+}*/
+    /*
+.a-paper-active .t-1-text-overlay {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}*/
+    .a-paper:hover, .a-paper.a-paper--hover {
+        transform: rotate(0deg) scale(1) translateY(10px);
+        width: 100%;
+        margin: 0;
+        max-height: 1200px;
+        z-index: 2;
+        margin: 60px 0;
+        overflow-y: auto;
+        min-height: 500px;
+        height: 100%;
+        outline: none;
+        /* Adds "padding" without shifting content */
+    }
+
+    .a-paper:hover::before, .a-paper.a-paper--hover::before {
+        background: none;
+        filter: brightness(1);
+        opacity: 0;
+        z-index: -1;
+    }
+    .a-paper:hover .t-1-text-overlay {
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    .a-paper.a-paper--hover .t-1-text-overlay {
+       visibility: hidden;
+        transition: display 0.3s ease;
+    }
+
+    .a-paper p {
+        font-size: clamp(var(--base-font), 2.2vw, var(--font-large));
+    }
+  }
+
+/* Adjustments for smaller screens */
+@media screen and (max-width: 767px) {
+    .m-1-wrapper {
+        padding: 1rem;
+    }
+
+    .m-1-wrapper .t-1-text-overlay {
+        margin: -1rem;
+    }
+
+    .a-paper {
+        min-height: 400px;
+        margin: 2rem 0;
+    }
+    .a-paper p {
+        font-size: var(--base-font);
+    }
+
+    /*
+    .a-paper-active {
+        max-height: 100%;
+        min-height: 100%;
+        margin: 2rem 0;
+    }
+*/
+    .t-1-text-overlay {
+        visibility: hidden;
+    }
+}

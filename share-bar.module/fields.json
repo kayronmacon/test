@@ -1,0 +1,101 @@
+[ {
+  "id" : "3dc20e5a-28c5-35b4-29c9-367a523e8358",
+  "name" : "share_and_print",
+  "display_width" : null,
+  "label" : "Share And Print",
+  "required" : false,
+  "locked" : false,
+  "display" : "toggle",
+  "type" : "boolean",
+  "default" : true
+}, {
+  "id" : "c5630a69-eda7-1231-74cd-303a7d2514e3",
+  "name" : "style",
+  "display_width" : null,
+  "label" : "Style",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "d1e2f3a4-b5c6-7890-abcd-ef1234567890",
+    "name" : "spacing",
+    "display_width" : null,
+    "label" : "Spacing",
+    "required" : false,
+    "locked" : false,
+    "type" : "spacing",
+    "display_width" : null,
+    "default" : { }
+  }, {
+    "id" : "4691fc1e-d0bf-52e9-4f82-2fa11a62bf77",
+    "name" : "share_print",
+    "display_width" : null,
+    "label" : "Share Print",
+    "required" : false,
+    "locked" : false,
+    "type" : "color",
+    "default" : {
+      "color" : "#FFFFFF",
+      "opacity" : 100
+    }
+  }, {
+    "id" : "a188c455-eee3-2874-73a6-2398b344b4d6",
+    "name" : "background_color",
+    "display_width" : null,
+    "label" : "Background Color",
+    "required" : false,
+    "locked" : false,
+    "type" : "color"
+  } ],
+  "tab" : "STYLE",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group"
+}, {
+  "id" : "283ec70d-ac65-f112-c5ad-ecd84d99159e",
+  "name" : "print_share",
+  "display_width" : null,
+  "label" : "Print Share",
+  "required" : false,
+  "locked" : false,
+  "visibility" : {
+    "controlling_field" : null,
+    "controlling_field_path" : "share_and_print",
+    "controlling_value_regex" : "true",
+    "property" : null,
+    "operator" : "EQUAL",
+    "access" : null
+  },
+  "children" : [ {
+    "id" : "66c1cfcd-db46-06db-83cb-0e03bf6ae9b6",
+    "name" : "share",
+    "display_width" : null,
+    "label" : "Share",
+    "required" : false,
+    "locked" : false,
+    "validation_regex" : "",
+    "allow_new_line" : false,
+    "show_emoji_picker" : false,
+    "type" : "text",
+    "default" : "Share this Page"
+  }, {
+    "id" : "2355fdce-5b36-eedb-f994-8c707b4ebca3",
+    "name" : "print",
+    "display_width" : null,
+    "label" : "Print",
+    "required" : false,
+    "locked" : false,
+    "validation_regex" : "",
+    "allow_new_line" : false,
+    "show_emoji_picker" : false,
+    "type" : "text",
+    "default" : "Print this page"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "default" : {
+    "share" : "Share this page",
+    "print" : "Print this page"
+  }
+} ]

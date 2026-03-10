@@ -1,0 +1,80 @@
+{% require_css %}
+<style>
+   /**
+   * This CSS rule sets the flex-direction property of the card element with the class "m-resources-card__item-card.m-resources-card__item-card--full.flip-layout".
+   * If the "flip_layout" variable is true, the flex-direction is set to "row".
+   */
+   @media screen and (min-width: 1001px) {
+   .m-resources-card__item-card.m-resources-card__item-card--full.m-resources-card__item-card--flip-layout {
+   {% if item.flip_layout %}
+   flex-direction: row;
+   {% endif %}
+   }
+   }
+   {% scope_css %}
+   .m-resources-card__item .m-resources-card__item-content {
+   padding: {{ module.style.content_padding }}rem;
+   }
+   {% end_scope_css %}
+</style>
+{% end_require_css %}
+<!-- This HTML-HUBL code represents a module for displaying a resources card. -->
+<div class="m-resources-card">
+   <div class="m-resources-card__top">
+      <div class="m-resources-card__top-left">
+         {{ module.top.content }}
+      </div>
+      <div class="m-resources-card__top-right">
+         {% set href = module.top.link.url.href %}
+         <a class="btn--1" href="{{ href }}"
+         {% if module.top.link.open_in_new_tab %}target="_blank"{% endif %}
+         {% if module.top.link.rel %}rel="{{ module.top.link.rel }}"{% endif %}
+         >
+         {{ module.top.link_text }}
+         <img class="icon-greater-than" src="{{ get_asset_url('../../images/icons/greater-than.svg') }}" alt="">
+         </a>
+      </div>
+   </div>
+   <div class="m-resources-card__item">
+      <!-- Loop through each card item in the module.cards array. -->
+      {% for item in module.cards %}
+      <div class="m-resources-card__item-card {{ item.card_length }} {% if item.flip_layout %}m-resources-card__item-card--flip-layout{% endif %}">
+         <div class="m-resources-card__item-img">
+            {% if item.image_field.src %}
+            <!-- Set the size attributes for the image based on the image_field properties. -->
+            {% set sizeAttrs = 'width="{{ item.image_field.width }}" height="{{ item.image_field.height }}"' %}
+            {% if item.image_field.size_type == 'auto' %}
+            {% set sizeAttrs = 'width="{{ item.image_field.width }}" height="{{ item.image_field.height }}"' %}
+            {% elif item.image_field.size_type == 'auto_custom_max' %}
+            {% set sizeAttrs = 'width="{{ item.image_field.max_width }}" height="{{ item.image_field.max_height }}"' %}
+            {% endif %}
+            <!-- Set the loading attribute for the image based on the image_field loading property. -->
+            {% set loadingAttr = item.image_field.loading != 'disabled' ? 'loading="{{ item.image_field.loading }}"' : '' %}
+            <!-- Render the image with the specified source, alt text, and attributes. -->
+            
+           <img {% if item.image_position or item.image_fit %}
+                 style="{{ item.image_position }}{{ item.image_fit }}"
+               {% endif %}
+                
+                 src="{{ item.image_field.src }}" alt="{{ item.image_field.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {% endif %}
+         </div>
+         <div class="m-resources-card__item-content">
+            <div class="m-resources-card__item-content-text">
+               {{ item.content }}
+            </div>
+            {% if item.display_button %}
+            <div class="m-resources-card__item-content-link">
+               <!-- Render the "Read More" button with the specified attributes. -->
+               <a class="button--{{ item.button }}" href="{{ item.link.url }}"
+               {% if item.link.open_in_new_tab %}target="_blank"{% endif %}
+               {% if item.link.rel %}rel="{{ item.link.rel }}"{% endif %}>
+                    {{ item.button_text }}
+                    </a>
+            </div>
+            {% endif %}
+         </div>
+      </div>
+      {% endfor %}
+   </div>
+</div>

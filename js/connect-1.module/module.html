@@ -1,0 +1,56 @@
+{% require_css %}
+<style>
+  {% scope_css %}
+  .m-connect-1__wrapper {
+    {{ module.style.container.spacing.css }}
+    background-color: {{ module.style.container.background_color.css or 'transparent' }};
+    {{ module.style.container.border.css }}
+  }
+  .m-connect-1__anchor {
+    {{ module.style.font.css }}
+  }
+  .m-connect-1__arrow {
+    color: {{ module.style.font.color }};
+  }
+  .m-connect-1__dropdown-content a:hover,
+  .m-connect-1__dropdown-content ul {
+    background-color: {{ module.style.background_color.css or 'var(--primary-color)' }};
+  }
+  .m-connect-1__item:focus-visible {
+    outline: 2px solid {{ module.style.background_color.css or 'var(--primary-color)' }};
+  }
+  {% end_scope_css %}
+</style>
+{% end_require_css %}
+
+
+<div class="m-connect-1__wrapper">
+  <nav class="m-connect-1">
+    <!-- Connect Dropdown -->
+    <div class="m-connect-1__item">
+      <a href="#" class="m-connect-1__anchor">Connect</a>
+      <div class="m-connect-1__arrow"></div>
+      <div class="m-connect-1__dropdown-content">
+{% simple_menu menu_tree="{{ module.menu_1 }}" %}
+      </div>
+    </div>
+
+    <!-- Contact Dropdown -->
+    <div class="m-connect-1__item">
+      <a href="#" class="m-connect-1__anchor">Contact</a>
+      <div class="m-connect-1__arrow"></div>
+      <div class="m-connect-1__dropdown-content">
+{% simple_menu menu_tree="{{ module.menu_2 }}" %}
+      </div>
+    </div>
+
+    <!-- Links Dropdown -->
+    <div class="m-connect-1__item">
+      <a href="#" class="m-connect-1__anchor">Links</a>
+      <div class="m-connect-1__arrow"></div>
+      <div class="m-connect-1__dropdown-content">
+{% simple_menu menu_tree="{{ module.menu_3 }}" %}
+      </div>
+    </div>
+  </nav>
+</div>

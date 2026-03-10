@@ -1,0 +1,10 @@
+{
+  "global" : false,
+  "content_types" : [ "QUOTE_TEMPLATE", "LANDING_PAGE", "SITE_PAGE", "BLOG_LISTING", "BLOG_POST" ],
+  "host_template_types" : [ "PAGE", "BLOG_POST", "BLOG_LISTING", "QUOTE" ],
+  "module_id" : 141467226117,
+  "label" : "Resource Cards",
+  "master_language" : "en",
+  "categories" : [ "BODY_CONTENT" ],
+  "is_available_for_new_content" : true
+}

@@ -1,0 +1,171 @@
+.m-resources-card {
+   max-width: var(--content-width);
+}
+
+.m-resources-card__top {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   flex-direction: row;
+}
+
+.m-resources-card__top .btn--10 {
+   width: 180px;
+   justify-content: flex-start;
+}
+
+.m-resources-card__top .m-resources-card__top-left {
+   width: 100%;
+   display: flex;
+   flex-direction: column;
+}
+
+.m-resources-card__top .m-resources-card__top-right {
+   width: 100%;
+   display: flex;
+   justify-content: flex-end;
+}
+
+.m-resources-card__item {
+   display: flex;
+   justify-content: space-between;
+   flex-wrap: wrap;
+}
+
+.m-resources-card__item .m-resources-card__item-card {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   width: 380px;
+   margin: 0.5rem 0rem 0.5rem 0rem;
+   background-color: var(--content-background, white);
+   box-shadow: 1px 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.m-resources-card__item .m-resources-card__item-img {
+   width: 100%;
+   height: 200px;
+}
+
+.m-resources-card__item .m-resources-card__item-img img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+
+}
+
+.m-resources-card__item .m-resources-card__item-content {
+   padding: 1rem;
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   height: 100%;
+}
+
+.m-resources-card__item .m-resources-card__item-content-link {
+   flex-grow: 1;
+   display: flex;
+   justify-content: flex-start;
+   align-items: flex-end;
+}
+
+/* Card Full */
+
+.m-resources-card__item-card.m-resources-card__item-card--full {
+   width: 100%;
+   flex-direction: row-reverse;
+}
+
+.m-resources-card__item-card.m-resources-card__item-card--full .m-resources-card__item-img {
+   width: 100%;
+}
+
+/* Card Full - 2/3 : 1/3 */
+.m-resources-card__item-card.m-resources-card__item-card--fullthird {
+   width: 100%;
+   flex-direction: row-reverse;
+}
+
+/* Card Half */
+.m-resources-card__item-card.m-resources-card__item-card--half {
+   width: 49.5%;
+}
+
+.m-resources-card__item-card.m-resources-card__item-card--half .m-resources-card__item-content {
+   width: 95%;
+   height: 100%;
+}
+
+/* Card Third */
+.m-resources-card__item-card.card--third .m-resources-card__item-img img,
+.m-resources-card__item-card.card--third .m-resources-card__item-img {
+   height: 200px;
+   width: 100%;
+}
+
+
+/* Desktop-specific styles go here */
+@media screen and (min-width: 1001px) {
+   .m-resources-card__item-card--full > .m-resources-card__item-img,
+   .m-resources-card__item-card--full > .m-resources-card__item-content {
+      flex-basis: 50%;
+   }
+}
+
+/*Tablet and above styles go here */
+@media (min-width: 768px) {
+   .m-resources-card__item-card--full > .m-resources-card__item-img,
+   .m-resources-card__item-card--fullthird > .m-resources-card__item-img {
+      height: 100%;
+   }
+   .m-resources-card__item-card--fullthird > .m-resources-card__item-content {
+      flex-basis: 66.67%;
+   }
+   .m-resources-card__item-card--fullthird > .m-resources-card__item-img {
+      flex-basis: 33.33%;
+   }
+}
+
+/* Mobile-specific styles go here */
+@media screen and (max-width: 767px) {
+   .m-resources-card__item-card.m-resources-card__item-card--full,
+   .m-resources-card__item-card.m-resources-card__item-card--fullthird {
+      flex-direction: column;
+      height: 100%;
+      max-width: 82vw;
+   }
+   .m-resources-card__item {
+      justify-content: space-between;
+   }
+   .m-resources-card__item {
+      justify-content: center;
+   }
+   .m-resources-card__item-card.m-resources-card__item-card--full,
+   .m-resources-card__item-card.m-resources-card__item-card--fullthird {
+      max-width: 85vw;
+   }
+   .m-resources-card__item-card.m-resources-card__item-card--half {
+      width: 80vw;
+   }
+   .m-resources-card__top {
+      flex-direction: column;
+      justify-content: center;
+   }
+   .m-resources-card__top .m-resources-card__top-right {
+      justify-content: center;
+   }
+   .m-resources-card__top .m-resources-card__top-left {
+      justify-content: center;
+   }
+}
+
+@media screen and (max-width: 500px) {
+   .m-resources-card__item .m-resources-card__item-card {
+      width: 350px;
+   }
+   .m-resources-card__item-card.m-resources-card__item-card--full .m-resources-card__item-img,
+   .m-resources-card__item-card.m-resources-card__item-card--fullthird .m-resources-card__item-content {
+      width: 100%;
+   }
+}

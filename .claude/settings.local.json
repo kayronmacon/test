@@ -1,7 +1,19 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git:*)"
+      "Bash(git:*)",
+      "Read(//c/Users/Dev/peerless/peerless/src/**)",
+      "Read(//c/Users/Dev/peerless/**)",
+      "Bash(cat \"C:/Users/Dev/peerless/peerless/src/templates/\"*.html 2>/dev/null | head -20 || ls \"C:/Users/Dev/peerless/peerless/src/templates/\")",
+      "Bash(find \"C:/Users/Dev/peerless/peerless/src/templates\" -name \"home*\" -o -name \"index*\" -o -name \"Home*\" 2>/dev/null | head -5; ls \"C:/Users/Dev/peerless/peerless/src/templates/\")",
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Users/Dev/peerless/peerless/src/sections/**)",
+      "Bash(done)",
+      "Bash(cat \"C:/Users/Dev/peerless/peerless/src/css/elements/_typography.css\" | head -60 && echo \"---\" && cat \"C:/Users/Dev/peerless/peerless/src/css/generic/\"*.css 2>/dev/null | head -40)",
+      "Bash(node -e \"const fs = require\\('fs'\\); const js = fs.readFileSync\\('C:/Users/Dev/test/js/builder.js','utf8'\\); try { new Function\\(js\\); console.log\\('JS OK'\\); } catch\\(e\\) { console.error\\('JS ERROR:', e.message\\); }\" 2>&1)",
+      "Bash(node -e \"const fs = require\\('fs'\\); const html = fs.readFileSync\\('C:/Users/Dev/test/builder.html','utf8'\\); const hasLinks = html.includes\\('builder.css'\\) && html.includes\\('builder.js'\\); const hasCanvas = html.includes\\('canvas-blocks'\\); const hasSidebar = html.includes\\('block-palette'\\); console.log\\('Links OK:', hasLinks, '| Canvas OK:', hasCanvas, '| Sidebar OK:', hasSidebar\\);\")",
+      "Bash(node -e \"const fs=require\\('fs'\\);try{new Function\\(fs.readFileSync\\('C:/Users/Dev/test/js/builder.js','utf8'\\)\\);console.log\\('JS OK'\\)}catch\\(e\\){console.error\\('ERROR:',e.message\\)}\")"
     ]
   }
 }

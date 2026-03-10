@@ -1,0 +1,35 @@
+.m-modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+  }
+
+  .m-modal__content {
+    background: var(--white);
+    padding: 1rem;
+    height: fit-content;
+    width: 90%;
+    max-width: 500px;
+    overflow: auto;
+    border-radius: 8px;
+    position: relative;
+  }
+  .m-modal__content h3 {
+    color: var(--black);
+  }
+
+  .m-modal__content__close {
+    position: absolute;
+    top: 0.75rem;
+    right: 1rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  .m-modal .form-title {
+   display: none; 
+  }

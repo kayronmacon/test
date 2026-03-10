@@ -1,0 +1,85 @@
+{% require_css %}
+<style>
+.m-pricing-table, .m-pricing-table__features {
+  background-color: {{ module.style.background_color.css }};
+  color: {{ module.style.primary.css or 'var(--white)' }};
+}
+.m-pricing-table__features__tiers__desc__price__desc, .m-pricing-table__row__title--alt2 {
+  color: {{ module.style.secondary.css }};
+  }
+  
+  @keyframes aurora-glow {
+  0% {
+    border-image-source: linear-gradient(135deg, {{ module.style.glow.color_1.css }}, {{ module.style.glow.color_2.css }}, {{ module.style.glow.color_3.css }});
+    
+  }
+  50% {
+    border-image-source: linear-gradient(135deg, {{ module.style.glow.color_3.css }}, {{ module.style.glow.color_1.css }}, {{ module.style.glow.color_2.css }});
+    
+  }
+  100% {
+    border-image-source: linear-gradient(135deg, {{ module.style.glow.color_1.css }}, {{ module.style.glow.color_2.css }}, {{ module.style.glow.color_3.css }});
+    
+  }
+}
+
+</style>
+{% end_require_css %}
+<div class="m-pricing-table" role="table">
+  <div class="m-pricing-table__features">
+    <div class="m-pricing-table__features__title">
+      <span class="m-pricing-table__features__title__text">{{ module.title }}</span>
+    </div>
+    <div class="m-pricing-table__features__tiers">
+      {% for item in module.features %}
+      <div class="m-pricing-table__features__tiers__desc">
+        <span class="m-pricing-table__features__tiers__desc__title" >{{ item.title }}</span>
+      {% if item.price %}<span class="m-pricing-table__features__tiers__desc__price">${{ item.price }}{% endif %}
+        {% if item.price_desc%}  <span class="m-pricing-table__features__tiers__desc__price__desc">
+            {{ item.price_desc }}
+        </span> {% endif %}
+        </span>
+      </div>
+        {% endfor %}
+    </div>
+  </div>
+        <!--- End of Features -->
+  {% for item in module.feature_section %}
+    {% if item.section_title %}
+  <div class="m-pricing-table__row m-pricing-table__row--alt" role="row">
+    <div class="m-pricing-table__row__title" role="cell">
+      <span class="m-pricing-table__row__title--header">{{ item.section_title }}</span>
+    </div>        
+  </div>
+{% endif %}
+
+    <!--- End of title row -->
+{% for item2 in item.feature %}
+  <div class="m-pricing-table__row" role="row">
+    <div class="m-pricing-table__row__title" role="cell">
+      {% if item2.premium_text and item2.premium == true %}
+      <span class="m-pricing-table__row__title--alt s-border--an1">{{ item2.premium_text }}</span>
+      {%  endif %}
+      <span class="m-pricing-table__row__title--alt2">{{ item2.feature_title }}</span>
+    </div>
+
+    <div class="m-pricing-table__row__tiers">
+               {% for item3 in item2.tiers %}
+      <div class="m-pricing-table__row__tiers__desc">
+        {% if item3.has_feature %}
+      <img {% if item3.feature_description %}style="margin-top:18px;"{% endif %} src="{{ get_asset_url('../../images/icons/check.svg') }}" alt="Check Icon" class="icon-check">
+       {% else %}
+      <img {% if item3.feature_description %}style="margin-top:18px;"{% endif %} src="{{ get_asset_url('../../images/icons/minus.svg') }}" alt="Minus Icon" class="icon-minus">
+        
+        {% endif %}
+        {% if item3.feature_description %}
+          <span>{{ item3.feature_description }}</span>
+          {% endif %}
+      </div>
+          {% endfor %}
+    </div>
+
+  </div>
+{% endfor %}
+      {% endfor %}
+      </div>

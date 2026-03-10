@@ -1,0 +1,40 @@
+/* Table */
+
+table {
+  border-collapse: collapse;
+  margin-bottom: 1.4rem;
+  overflow-wrap: break-word;
+  width: 100%;
+}
+
+/* Table cells */
+
+td,
+th {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  vertical-align: top;
+}
+
+/* Table header */
+
+thead th {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  vertical-align: bottom;
+}
+
+/* Table rows */
+
+tbody tr:nth-child(odd) {
+  background-color: var(--content-background);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--background-color);
+}
+
+tbody tr:hover {
+  background-color: rgba(18, 194, 201, 0.06);
+}

@@ -1,0 +1,57 @@
+{% require_css %}
+
+<style>
+    {% scope_css %}
+    .m-share-bar__content__wrapper {
+      {{ module.style.spacing.css }}
+      {% if module.style.share_print.css %}
+      color: {{ module.style.share_print.css }};
+      {% endif %}
+      background-color: {{ module.style.background_color.css or 'var(--black)' }};
+    }
+  .m-share-bar__social a {
+    {% if module.style.share_print.css %}
+   color: {{ module.style.share_print.css }};
+   {% endif %}
+  }
+
+ {% end_scope_css %}
+</style>
+
+
+{% end_require_css %}
+
+<div class="m-share-bar__content__wrapper">
+<nav class="m-share-bar">
+
+{% if module.share_and_print %}
+<div class="m-share-bar__social">
+  <div class="m-share-bar__social__sites">
+    <span>
+      {{ module.print_share.share }}
+    </span>
+        
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url={{content.absolute_url}}" aria-label="Share on LinkedIn" target="_blank" title="Share on Linkedin" onclick="return !window.open(this.href, 'Linkedin', 'width=600,height=500')"><img src="{{ get_asset_url('../../images/icons/linkedin-in.svg') }}" alt="Linkedin Icon" class="icon-linkedin"></a>
+    <a href="https://twitter.com/share?url={{ content.absolute_url }}&amp;text={{ content.name|striptags }} - {{ content.meta_description }}" target="_blank" title="Tweet" onclick="return !window.open(this.href, 'Twitter', 'width=600,height=500')">
+    <img src="{{ get_asset_url('../../images/icons/x-twitter.svg') }}" alt="Twitter X Icon" class="icon-twitter-x">
+          <a href="https://www.facebook.com/sharer/sharer.php?u={{ content.absolute_url }}%2F&amp;title={{ content.name|striptags }}&amp;picture=&amp;description={{ content.meta_description}}" title="Share on Facebook" target="_blank" onclick="return !window.open(this.href, 'Facebook', 'width=600,height=500')"><img src="{{ get_asset_url('../../images/icons/facebook-f.svg') }}" alt="Facebook Icon" class="icon-facebook"></a>
+          <a href="#" class="m-share-bar__copy-link" onclick="copyPageUrl(event)" title="Copy link">
+          <img src="{{ get_asset_url('../../images/icons/copy.svg') }}" alt="Copy Link Icon" class="icon-copy">
+        </a>
+        <div id="p-copy-notification" class="m-share-bar__copy-popup">Link copied!</div>
+  </div>
+  <div class="m-share-bar__social__print"> 
+<span>{{ module.print_share.print }}</span>
+    <a href="#" onclick="window.print()" aria-label="print"><img src="{{ get_asset_url('../../images/icons/print.svg') }}" alt="Print Icon" class="icon-print"></a>
+  </div>
+
+ 
+
+</div>
+  {% endif %}
+</nav>
+</div>
+<script>
+
+</script>
+

@@ -1,0 +1,153 @@
+:root {
+ --green-filter: brightness(0) saturate(100%) invert(50%) sepia(100%) hue-rotate(90deg) saturate(300%);
+}
+
+
+.m-pricing-table {
+  font-family: "Mona Sans", sans-serif;
+  width: 100%;
+  
+}
+
+.m-pricing-table__features {
+  display: flex;
+  flex-direction:row;
+  font-size: 1.5rem;
+  padding: 1.5rem 0rem;
+  position: sticky;
+  border-bottom: 3px solid rgb(31, 37, 43);
+  top:0;
+  z-index: 10;
+}
+
+.m-pricing-table__features__title {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.m-pricing-table__features__tiers, .m-pricing-table__row__tiers  {
+  display: flex;
+  flex-direction:row;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  flex: 0 0 75%;
+  max-width: 75%;
+}
+
+.m-pricing-table__features__tiers__desc {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 25%;
+}
+.m-pricing-table__features__tiers__desc__price {
+  font-size: 0.75rem;
+}
+
+.m-pricing-table__features__tiers__desc__title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.2rem;
+}
+
+.m-pricing-table__row {
+  display: flex;
+  flex-direction:row;
+  padding: 1rem 0;
+  border-bottom: 3px solid rgb(31, 37, 43);
+  min-height: 90px;
+}
+
+.m-pricing-table__row--alt {
+  border: none;
+}
+
+.m-pricing-table__row__title--header {
+  font-weight: 600;
+}
+.m-pricing-table__row__title--alt {
+  font-size: 0.7rem;
+  width: fit-content;
+  margin-bottom: 0.5rem;
+  padding: 0.15rem 0.4rem;
+  font-weight: 600;
+}
+
+.m-pricing-table__row__title--alt2 {
+  font-size: 0.9rem;
+}
+
+
+.m-pricing-table__row__tiers__desc {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 25%;
+}
+.m-pricing-table__row__tiers__desc span {
+  padding-top: 0.2rem;
+  margin-right: 8px;
+}
+
+.m-pricing-table__features__title, .m-pricing-table__row__title {
+  flex: 0 0 25%; /* 3 out of 12 columns (25%) */
+  max-width: 25%;
+  letter-spacing: -0.5px;
+  flex-direction: column;
+  display: flex;
+ 
+}
+
+.m-pricing-table .icon-check {
+  margin-right: 8px;
+  height: 1.5rem;
+  filter: var(--green-filter);
+}
+
+.m-pricing-table .icon-minus {
+  margin-right: 8px;
+  height: 1.5rem;
+  filter: var(--black-filter);
+}
+
+.s-border--an1 {
+  border: 3px solid transparent;
+  border-image: linear-gradient(135deg, var(--secondary-color), #c471ed, var(--primary-color, #f64f59));
+  border-image-slice: 1;
+  animation: aurora-glow 3s infinite ease-in-out;
+}
+
+
+@media (max-width: 767px) {
+  .m-pricing-table__features, .m-pricing-table__features__title__text, .m-pricing-table__row__title--header {
+    font-size: clamp(0.8rem, 0.4rem + 3vw, 100%);
+  }
+  .m-pricing-table__features__tiers__desc__price, .m-pricing-table__row__title--alt {
+    font-size: clamp(0.55rem, 0.4rem + 1vw, 100%);
+  }
+  .m-pricing-table__features__tiers__desc__title {
+    font-size: clamp(0.7rem, 0.52rem + 1.5vw, 100%);
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
+  .m-pricing-table__row__title--alt2 {
+    font-size: clamp(0.6rem, 0.4rem + 1.3vw, 100%);
+  }
+  .m-pricing-table__row__tiers__desc span {
+    font-size: clamp(.6rem, .4rem + 1.3vw, 100%)
+  }
+  .m-pricing-table .icon-minus, .m-pricing-table .icon-check {
+    height: clamp(0.8rem, 0.73rem + 2vw, 1.5rem);
+  }
+  .m-pricing-table__features__title, .m-pricing-table__row__title, .m-pricing-table__features__tiers {
+    letter-spacing: calc(-1.5px + 0.17vw);
+  }
+  .m-pricing-table__row__title--alt {
+    padding: .1rem .3rem;
+  }
+  .m-pricing-table__row__title--header {
+    width: 35vw;
+  }
+}

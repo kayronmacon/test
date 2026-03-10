@@ -1,0 +1,335 @@
+[ {
+  "id" : "a656d416-3de9-d200-8750-8710d306ed54",
+  "name" : "menu_1",
+  "label" : "Connect",
+  "required" : false,
+  "locked" : false,
+  "type" : "simplemenu",
+  "display_width" : null,
+  "default" : [ {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "LinkedIn",
+    "linkUrl" : "<a href=\"https://www.linkedin.com/in/profile-name\" aria-label=\"Connect on LinkedIn\" target=\"_blank\" title=\"Connect on LinkedIn\" onclick=\"return !window.open(this.href, 'LinkedIn', 'width=600,height=500')\"></a>",
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  }, {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "Facebook",
+    "linkUrl" : "<a href=\"https://www.facebook.com/{{ module.socials.facebook }}\" title=\"Connect on Facebook\" target=\"_blank\" onclick=\"return !window.open(this.href, 'Facebook', 'width=600,height=500')\"></a>",
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  }, {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "Instagram ",
+    "linkUrl" : "<a href=\"https://www.instagram.com/{{ module.socials.instagram }}\" title=\"Connect on Instagram\" target=\"_blank\" onclick=\"return !window.open(this.href, 'Instagram', 'width=600,height=500')\"></a>",
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  }, {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "X",
+    "linkUrl" : "<a href=\"https://x.com/{{ module.socials.x }}\" target=\"_blank\" title=\"Connect on X\" onclick=\"return !window.open(this.href, 'Twitter', 'width=600,height=500')\"></a>",
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  } ]
+}, {
+  "id" : "c6749fa0-0823-73b6-5630-e50f32830503",
+  "name" : "menu_2",
+  "label" : "Contact",
+  "required" : false,
+  "locked" : false,
+  "type" : "simplemenu",
+  "display_width" : null,
+  "default" : [ {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "+1 (800) 000-0000",
+    "linkUrl" : "<a href=\"tel:+18000000000\"></a>",
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  }, {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "hello@peerlesstheme.com",
+    "linkUrl" : "<a href=\"mailto:hello@peerlesstheme.com\"></a>",
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  } ]
+}, {
+  "id" : "63fc7c14-76c9-cd79-ce77-e489f792fbf5",
+  "name" : "style",
+  "label" : "Style",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "a3f1c8d2-11bb-4e90-b2a1-7c3e9f0d5a12",
+    "name" : "container",
+    "label" : "Container",
+    "required" : false,
+    "locked" : false,
+    "children" : [ {
+      "id" : "b4e2d9c1-22cc-5f01-c3b2-8d4f0a1e6b23",
+      "name" : "spacing",
+      "label" : "Spacing",
+      "required" : false,
+      "locked" : false,
+      "type" : "spacing",
+      "display_width" : null,
+      "default" : {
+        "top" : { "value" : 2, "units" : "rem" },
+        "bottom" : { "value" : 2, "units" : "rem" },
+        "left" : { "value" : 2, "units" : "rem" },
+        "right" : { "value" : 2, "units" : "rem" }
+      }
+    }, {
+      "id" : "c5f3e0d2-33dd-6012-d4c3-9e5a1b2f7c34",
+      "name" : "background_color",
+      "label" : "Background Color",
+      "required" : false,
+      "locked" : false,
+      "type" : "color",
+      "display_width" : null,
+      "default" : {
+        "color" : null,
+        "opacity" : null
+      }
+    }, {
+      "id" : "d6a4f1e3-44ee-7123-e5d4-0f6b2c3a8d45",
+      "name" : "border",
+      "label" : "Border",
+      "required" : false,
+      "locked" : false,
+      "allow_custom_border_sides" : false,
+      "type" : "border",
+      "display_width" : null,
+      "default" : {
+        "top" : { "style" : "none" },
+        "bottom" : { "style" : "none" },
+        "left" : { "style" : "none" },
+        "right" : { "style" : "none" }
+      }
+    } ],
+    "tab" : "STYLE",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : {
+      "spacing" : {
+        "top" : { "value" : 2, "units" : "rem" },
+        "bottom" : { "value" : 2, "units" : "rem" },
+        "left" : { "value" : 2, "units" : "rem" },
+        "right" : { "value" : 2, "units" : "rem" }
+      },
+      "background_color" : {
+        "color" : null,
+        "opacity" : null
+      },
+      "border" : {
+        "top" : { "style" : "none" },
+        "bottom" : { "style" : "none" },
+        "left" : { "style" : "none" },
+        "right" : { "style" : "none" }
+      }
+    }
+  }, {
+    "id" : "82d68170-6e93-a963-e9b5-3d453bdfc695",
+    "name" : "font",
+    "label" : "Font",
+    "help_text" : "Only adjust settings that deviate from optimal defaults.",
+    "required" : false,
+    "locked" : false,
+    "load_external_fonts" : true,
+    "type" : "font",
+    "display_width" : null,
+    "default" : { }
+  }, {
+    "id" : "3542a4cf-6d04-a552-2b0e-e0032ff7547d",
+    "name" : "background_color",
+    "label" : "Module Color",
+    "required" : false,
+    "locked" : false,
+    "type" : "color",
+    "display_width" : null,
+    "default" : {
+      "color" : null,
+      "opacity" : null
+    }
+  }, {
+    "id" : "cedb2ecb-be3e-da54-7dda-32056f5f02e5",
+    "name" : "background",
+    "label" : "Background",
+    "required" : false,
+    "locked" : false,
+    "type" : "color",
+    "display_width" : null,
+    "default" : {
+      "color" : null,
+      "opacity" : null
+    }
+  } ],
+  "tab" : "STYLE",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "container" : {
+      "spacing" : {
+        "top" : { "value" : 2, "units" : "rem" },
+        "bottom" : { "value" : 2, "units" : "rem" },
+        "left" : { "value" : 2, "units" : "rem" },
+        "right" : { "value" : 2, "units" : "rem" }
+      },
+      "background_color" : {
+        "color" : null,
+        "opacity" : null
+      },
+      "border" : {
+        "top" : { "style" : "none" },
+        "bottom" : { "style" : "none" },
+        "left" : { "style" : "none" },
+        "right" : { "style" : "none" }
+      }
+    },
+    "font" : { },
+    "background_color" : {
+      "color" : null,
+      "opacity" : null
+    },
+    "background" : {
+      "color" : null,
+      "opacity" : null
+    }
+  }
+}, {
+  "id" : "fc32bb3b-e498-e954-32c5-3ffc3c77204b",
+  "name" : "menu_3",
+  "label" : "Links",
+  "required" : false,
+  "locked" : false,
+  "type" : "simplemenu",
+  "display_width" : null,
+  "default" : [ {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "Documentation",
+    "linkUrl" : null,
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  }, {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "HubSpot Marketplace",
+    "linkUrl" : null,
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  }, {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "Changelog",
+    "linkUrl" : null,
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  }, {
+    "isPublished" : false,
+    "pageLinkId" : null,
+    "contentGroupId" : null,
+    "pageLinkName" : null,
+    "isDeleted" : null,
+    "categoryId" : null,
+    "subCategory" : null,
+    "contentType" : null,
+    "state" : null,
+    "linkLabel" : "Blog",
+    "linkUrl" : null,
+    "linkParams" : null,
+    "linkTarget" : null,
+    "type" : "URL_LINK",
+    "children" : [ ]
+  } ]
+} ]

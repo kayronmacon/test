@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Web app template — replace this with your app description." />
-  <title>App Name</title>
+  <meta name="description" content="PageForge — a visual page builder powered by Peerless blocks. Assemble, edit, and export clean HTML pages in minutes." />
+  <title>PageForge — Visual Page Builder</title>
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
 
   <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/variables.css" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -18,15 +19,16 @@
   <header class="navbar" id="navbar">
     <div class="container navbar__inner">
       <a href="#" class="navbar__logo">
-        <img src="assets/icons/logo.svg" alt="App logo" width="32" height="32" />
-        <span>AppName</span>
+        <img src="assets/icons/logo.svg" alt="PageForge logo" width="32" height="32" />
+        <span>PageForge</span>
       </a>
 
       <nav class="navbar__links" id="nav-links" aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
         <a href="#features">Features</a>
-        <a href="#media">Media</a>
+        <a href="#blocks">Blocks</a>
         <a href="#about">About</a>
-        <a href="#contact" class="btn btn--outline">Contact</a>
+        <a href="builder.html" class="btn btn--outline">Open Builder</a>
       </nav>
 
       <button class="navbar__burger" id="nav-burger" aria-label="Toggle navigation" aria-expanded="false">
@@ -41,23 +43,22 @@
     <section class="hero" id="home">
       <div class="container hero__inner">
         <div class="hero__text">
-          <span class="badge">v1.0 — Template</span>
-          <h1>Build something<br /><span class="gradient-text">remarkable.</span></h1>
+          <span class="badge">Powered by Peerless Blocks</span>
+          <h1>Build pages.<br /><span class="gradient-text">Ship faster.</span></h1>
           <p class="hero__subtitle">
-            A clean, modern web app template. Replace this copy with your own pitch,
-            swap in your colors, and ship fast.
+            PageForge is a browser-based visual builder. Pick from a library of
+            production-ready Peerless blocks, edit content inline, upload your
+            images, then export a clean standalone HTML file — no code, no build step.
           </p>
           <div class="hero__actions">
-            <a href="#features" class="btn btn--primary">Get Started</a>
-            <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn--ghost">
-              View on GitHub
-            </a>
+            <a href="builder.html" class="btn btn--primary">Launch Builder</a>
+            <a href="#how-it-works" class="btn btn--ghost">See How It Works</a>
           </div>
         </div>
         <div class="hero__media">
           <img
             src="assets/images/hero.svg"
-            alt="Hero illustration"
+            alt="PageForge builder interface"
             class="hero__img"
             width="520"
             height="380"
@@ -66,12 +67,12 @@
       </div>
     </section>
 
-    <!-- ========== FEATURES ========== -->
-    <section class="features section" id="features">
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="features section" id="how-it-works">
       <div class="container">
         <div class="section-header">
-          <h2>Features</h2>
-          <p>Everything you need to get started quickly.</p>
+          <h2>How It Works</h2>
+          <p>Three steps from blank canvas to exported page.</p>
         </div>
         <div class="features__grid">
 
@@ -79,99 +80,131 @@
             <div class="card__icon">
               <img src="assets/icons/icon-bolt.svg" alt="" aria-hidden="true" width="28" height="28" />
             </div>
-            <h3>Fast by Default</h3>
-            <p>Zero dependencies, pure HTML/CSS/JS. Ships instantly with no build step.</p>
+            <h3>1. Pick Your Blocks</h3>
+            <p>Search the sidebar for the section you need — hero, pricing, FAQ, testimonials, gallery, and more. Click to drop it onto the canvas.</p>
           </div>
 
           <div class="card" data-animate>
             <div class="card__icon">
               <img src="assets/icons/icon-palette.svg" alt="" aria-hidden="true" width="28" height="28" />
             </div>
-            <h3>Themeable</h3>
-            <p>CSS custom properties power every color and spacing token — change one var, restyle everything.</p>
+            <h3>2. Edit Inline</h3>
+            <p>Click any text on the canvas to edit it directly. Click image placeholders to upload your own photos. Reorder blocks with the ↑ ↓ controls.</p>
           </div>
 
           <div class="card" data-animate>
             <div class="card__icon">
               <img src="assets/icons/icon-responsive.svg" alt="" aria-hidden="true" width="28" height="28" />
             </div>
-            <h3>Fully Responsive</h3>
-            <p>Mobile-first grid and flexbox layouts adapt from 320 px to ultra-wide screens.</p>
+            <h3>3. Export & Ship</h3>
+            <p>Hit <strong>Export HTML</strong> to download a fully self-contained HTML file with all styles and images baked in — ready to host anywhere.</p>
           </div>
 
           <div class="card" data-animate>
             <div class="card__icon">
               <img src="assets/icons/icon-a11y.svg" alt="" aria-hidden="true" width="28" height="28" />
             </div>
-            <h3>Accessible</h3>
-            <p>Semantic HTML, ARIA attributes, and keyboard-navigable components out of the box.</p>
+            <h3>Preview First</h3>
+            <p>Use the <strong>Preview</strong> button to open a full-fidelity view of your page in a new tab before you export — exactly what visitors will see.</p>
           </div>
 
         </div>
       </div>
     </section>
 
-    <!-- ========== MEDIA GALLERY ========== -->
-    <section class="media-section section" id="media">
+    <!-- ========== FEATURES ========== -->
+    <section class="features section" id="features">
       <div class="container">
         <div class="section-header">
-          <h2>Media</h2>
-          <p>Images and video ready to swap with your own content.</p>
+          <h2>Everything You Need</h2>
+          <p>PageForge is built on top of the Peerless theme — fast, accessible, and fully responsive.</p>
         </div>
+        <div class="features__grid">
 
-        <!-- Image gallery -->
-        <div class="gallery" role="list">
-          <figure class="gallery__item" role="listitem">
-            <img
-              src="assets/images/photo-1.svg"
-              alt="Gallery image 1"
-              loading="lazy"
-              width="400"
-              height="260"
-            />
-            <figcaption>Caption one</figcaption>
-          </figure>
+          <div class="card" data-animate>
+            <div class="card__icon">
+              <img src="assets/icons/icon-bolt.svg" alt="" aria-hidden="true" width="28" height="28" />
+            </div>
+            <h3>No Build Step</h3>
+            <p>Zero dependencies. Open <code>builder.html</code> in any browser and start building immediately — no npm, no bundler, no config.</p>
+          </div>
 
-          <figure class="gallery__item" role="listitem">
-            <img
-              src="assets/images/photo-2.svg"
-              alt="Gallery image 2"
-              loading="lazy"
-              width="400"
-              height="260"
-            />
-            <figcaption>Caption two</figcaption>
-          </figure>
+          <div class="card" data-animate>
+            <div class="card__icon">
+              <img src="assets/icons/icon-palette.svg" alt="" aria-hidden="true" width="28" height="28" />
+            </div>
+            <h3>Themeable Tokens</h3>
+            <p>All colors, fonts, and spacing live in <code>css/variables.css</code>. Change a single custom property and the entire output re-themes instantly.</p>
+          </div>
 
-          <figure class="gallery__item" role="listitem">
-            <img
-              src="assets/images/photo-3.svg"
-              alt="Gallery image 3"
-              loading="lazy"
-              width="400"
-              height="260"
-            />
-            <figcaption>Caption three</figcaption>
-          </figure>
+          <div class="card" data-animate>
+            <div class="card__icon">
+              <img src="assets/icons/icon-responsive.svg" alt="" aria-hidden="true" width="28" height="28" />
+            </div>
+            <h3>Mobile-First Layouts</h3>
+            <p>Every Peerless block is built mobile-first. Exported pages look great from 320 px to ultrawide without a single media query you have to write.</p>
+          </div>
+
+          <div class="card" data-animate>
+            <div class="card__icon">
+              <img src="assets/icons/icon-a11y.svg" alt="" aria-hidden="true" width="28" height="28" />
+            </div>
+            <h3>Accessible by Default</h3>
+            <p>Semantic HTML, ARIA roles, and keyboard-navigable components come standard in every block — no extra work required.</p>
+          </div>
+
+          <div class="card" data-animate>
+            <div class="card__icon">
+              <img src="assets/icons/icon-bolt.svg" alt="" aria-hidden="true" width="28" height="28" />
+            </div>
+            <h3>Undo History</h3>
+            <p>Every action is tracked. Hit <kbd>Ctrl Z</kbd> to step back through up to 40 states — block additions, deletions, and reorders.</p>
+          </div>
+
+          <div class="card" data-animate>
+            <div class="card__icon">
+              <img src="assets/icons/icon-a11y.svg" alt="" aria-hidden="true" width="28" height="28" />
+            </div>
+            <h3>Image Uploads</h3>
+            <p>Click any image placeholder in the canvas to upload a photo from your computer. Images are embedded as data URLs in the exported file.</p>
+          </div>
+
         </div>
+      </div>
+    </section>
 
-        <!-- Video -->
-        <div class="video-wrapper">
-          <video
-            id="demo-video"
-            controls
-            preload="metadata"
-            poster="assets/images/video-poster.svg"
-            aria-label="Demo video"
-          >
-            <source src="assets/videos/demo.mp4" type="video/mp4" />
-            <source src="assets/videos/demo.webm" type="video/webm" />
-            <p>Your browser doesn't support HTML video.
-              <a href="assets/videos/demo.mp4">Download the video</a> instead.
-            </p>
-          </video>
+    <!-- ========== BLOCKS ========== -->
+    <section class="about section" id="blocks">
+      <div class="container about__inner">
+        <div class="about__text">
+          <h2>12 Production-Ready Blocks</h2>
+          <p>
+            PageForge ships with a full home-page template pre-loaded — every block
+            sourced directly from the Peerless module library and ported to static HTML.
+          </p>
+          <ul class="checklist">
+            <li>Mega Menu with dropdown support</li>
+            <li>Hero Banner with CTA buttons</li>
+            <li>Section Header + Cards Grid</li>
+            <li>Two-Column Media Block</li>
+            <li>Animated Image Reveal (IntersectionObserver)</li>
+            <li>Testimonial Carousel</li>
+            <li>Pricing Table</li>
+            <li>FAQ Accordion</li>
+            <li>Image Gallery</li>
+            <li>Contact Form</li>
+            <li>Footer with social links</li>
+          </ul>
         </div>
-
+        <div class="about__image">
+          <img
+            src="assets/images/about.svg"
+            alt="Block library illustration"
+            loading="lazy"
+            width="460"
+            height="340"
+          />
+        </div>
       </div>
     </section>
 
@@ -179,21 +212,23 @@
     <section class="about section" id="about">
       <div class="container about__inner">
         <div class="about__text">
-          <h2>About</h2>
+          <h2>Built on Peerless</h2>
           <p>
-            Replace this section with your app's story, team info, or any long-form
-            content. The two-column layout collapses gracefully on smaller screens.
+            Peerless is a performance-first CMS theme engineered for speed and clean
+            code. PageForge takes its module library — the same blocks used on live
+            HubSpot sites — and makes them instantly composable in any browser,
+            for any project.
           </p>
           <ul class="checklist">
-            <li>Bullet point one</li>
-            <li>Bullet point two</li>
-            <li>Bullet point three</li>
+            <li>All original Peerless class names preserved</li>
+            <li>CSS custom properties from <code>variables.css</code> power every token</li>
+            <li>Exported HTML works standalone — no CMS required</li>
           </ul>
         </div>
         <div class="about__image">
           <img
-            src="assets/images/about.svg"
-            alt="About illustration"
+            src="assets/images/hero.svg"
+            alt="Peerless theme illustration"
             loading="lazy"
             width="460"
             height="340"
@@ -206,8 +241,8 @@
     <section class="contact section" id="contact">
       <div class="container">
         <div class="section-header">
-          <h2>Contact</h2>
-          <p>Drop us a message and we'll get back to you.</p>
+          <h2>Get in Touch</h2>
+          <p>Questions about PageForge or the Peerless theme? Send us a message.</p>
         </div>
         <form class="contact-form" id="contact-form" novalidate>
           <div class="form-group">
@@ -236,11 +271,11 @@
   <!-- ========== FOOTER ========== -->
   <footer class="footer">
     <div class="container footer__inner">
-      <p>&copy; <span id="year"></span> AppName. All rights reserved.</p>
+      <p>&copy; <span id="year"></span> PageForge. Built on the Peerless theme.</p>
       <nav class="footer__links" aria-label="Footer navigation">
-        <a href="#">Privacy</a>
-        <a href="#">Terms</a>
-        <a href="#">GitHub</a>
+        <a href="builder.html">Builder</a>
+        <a href="#features">Features</a>
+        <a href="#blocks">Blocks</a>
       </nav>
     </div>
   </footer>

@@ -1,0 +1,94 @@
+{# HubSpot Custom Mega Menu Module #}
+
+{% set menu_data = menu(module.menu, "site_root").children %}
+
+{# Mobile Hamburger Toggle - Place this in your header, separate from the mega-menu #}
+<div class="mega-menu-wrapper">
+  <button class="mega-menu__mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span class="mega-menu__hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+  </button>
+
+  {# Desktop Navigation #}
+  <nav class="mega-menu" aria-label="Main Navigation">
+    <ul class="mega-menu__list">
+      {% for item in menu_data %}
+        <li class="mega-menu__item{% if item.children %} mega-menu__item--has-dropdown{% endif %}" data-dropdown-id="dropdown-{{ loop.index }}">
+          <div class="mega-menu__item-wrapper">
+            {% if item.url %}
+              <a href="{{ item.url }}" 
+                 class="mega-menu__link{% if item.activeNode %} mega-menu__link--active{% endif %}"
+                 {% if item.linkTarget %}target="_blank" rel="noopener"{% endif %}>
+                {{ item.label }}
+              </a>
+            {% else %}
+              <span class="mega-menu__link">{{ item.label }}</span>
+            {% endif %}
+            
+            {% if item.children %}
+              <button class="mega-menu__item-toggle" aria-label="Toggle {{ item.label }}" aria-haspopup="true" aria-expanded="false">
+                <svg class="mega-menu__arrow" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                  <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </button>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+    
+    {# Dropdowns outside of list items - positioned globally #}
+    <div class="mega-menu__dropdowns-container">
+      {% for item in menu_data %}
+        {% if item.children %}
+          <div class="mega-menu__dropdown" data-dropdown-id="dropdown-{{ loop.index }}">
+            <div class="mega-menu__dropdown-inner">
+              <div class="mega-menu__columns">
+                {% for child in item.children %}
+                  <div class="mega-menu__column{% if child.children %} mega-menu__column--has-children{% endif %}">
+                    <div class="mega-menu__column-header">
+                      {% if child.url %}
+                        <a href="{{ child.url }}" class="mega-menu__column-title">
+                          {{ child.label }}
+                        </a>
+                      {% else %}
+                        <span class="mega-menu__column-title">{{ child.label }}</span>
+                      {% endif %}
+                      
+                      {% if child.children %}
+                        <button class="mega-menu__column-expand" aria-label="Expand {{ child.label }}" aria-expanded="false">
+                          <svg width="12" height="8" viewBox="0 0 12 8" fill="none">
+                            <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                          </svg>
+                        </button>
+                      {% endif %}
+                    </div>
+                    
+                    {% if child.children %}
+                      <ul class="mega-menu__sublist">
+                        {% for subchild in child.children %}
+                          <li class="mega-menu__subitem">
+                            {% if subchild.url %}
+                              <a href="{{ subchild.url }}" class="mega-menu__sublink">
+                                {{ subchild.label }}
+                              </a>
+                            {% else %}
+                              <span class="mega-menu__sublink">{{ subchild.label }}</span>
+                            {% endif %}
+                          </li>
+                        {% endfor %}
+                      </ul>
+                    {% endif %}
+                  </div>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </nav>
+</div>
